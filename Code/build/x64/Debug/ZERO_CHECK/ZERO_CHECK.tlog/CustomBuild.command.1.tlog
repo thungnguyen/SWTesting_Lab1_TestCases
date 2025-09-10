@@ -1,0 +1,10 @@
+^D:\C++\CODE\BUILD\CMAKEFILES\0FDAD0C0929989E5D08D20DC43F4F405\GENERATE.STAMP.RULE
+setlocal
+C:\Users\admin\vcpkg\downloads\tools\cmake-3.30.1-windows\cmake-3.30.1-windows-i386\bin\cmake.exe -SD:/C++/Code -BD:/C++/Code/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/C++/Code/build/TestCau2.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

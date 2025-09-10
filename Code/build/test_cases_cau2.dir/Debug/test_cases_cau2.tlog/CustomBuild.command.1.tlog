@@ -1,0 +1,10 @@
+^D:\C++\CODE\CMAKELISTS.TXT
+setlocal
+C:\Users\admin\vcpkg\downloads\tools\cmake-3.30.1-windows\cmake-3.30.1-windows-i386\bin\cmake.exe -SD:/C++/Code -BD:/C++/Code/build --check-stamp-file D:/C++/Code/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

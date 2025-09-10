@@ -1,0 +1,10 @@
+^D:\KTPM\TUAN 1\CODE\BUILD\CMAKEFILES\E005A3F6C0D182263D3B075D9253994F\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SD:/KTPM/Tuan 1/Code" "-BD:/KTPM/Tuan 1/Code/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "D:/KTPM/Tuan 1/Code/build/TestCau2.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

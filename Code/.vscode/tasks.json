@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build GTest",
+            "type": "shell",
+            "command": "cl",
+            "args": [
+                "/EHsc",
+                "/I", "${workspaceFolder}/googletest/googletest/include",
+                "/I", "${workspaceFolder}/googletest/googlemock/include",
+                "${workspaceFolder}/test_cases_cau2.cpp",
+                "D:/KTPM/Tuan 1/Code/googletest/build/lib/Release/gtest.lib",
+                "D:/KTPM/Tuan 1/Code/googletest/build/lib/Release/gtest_main.lib",
+                "D:/KTPM/Tuan 1/Code/googletest/build/lib/Release/gmock.lib",
+                "D:/KTPM/Tuan 1/Code/googletest/build/lib/Release/gmock_main.lib",
+                "/Fe:${workspaceFolder}/build/runTests.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$msCompile"]
+        }
+    ]
+}
